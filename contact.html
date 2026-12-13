@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تواصل معنا - بليلة</title>
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="stylesheet" href="./style/contact.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <nav class="container-nav">
+          <div class="title">
+            <h1>بليلة</h1>
+          </div>
+          <button
+            class="menu-toggle"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="nav-menu" id="nav-menu">
+            <ul>
+              <li><a href="/index.html">الرئيسية</a></li>
+              <li><a href="/about.html">من نحن</a></li>
+              <li><a href="/menu.html">المنيو</a></li>
+              <li><a href="/contact.html">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-actions">
+              <a href="/login.html" class="login">تسجيل دخول</a>
+              <a href="#" class="signup">حساب جديد</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="contact-hero" data-aos="fade-up">
+      <div class="hero-inner">
+        <span class="eyebrow"> إحنا نحب نسمع منك </span>
+
+        <h1>
+          كل حكاية حلوة<br />
+          <span>بتبدأ بكلمة.</span>
+        </h1>
+
+        <p>
+          سواء عندك سؤال، اقتراح، أو حابب تطلب كمية لمناسبة خاصة، إحنا موجودين
+          علشان نسمعك ونساعدك.
+        </p>
+
+        <a href="#contact-area" class="hero-link">
+          ابدأ محادثتك معانا
+          <span>↓</span>
+        </a>
+      </div>
+    </section>
+    <section class="contact-area" id="contact-area">
+      <aside class="contact-info" data-aos="fade-left">
+        <span class="section-label">خلينا نتكلم</span>
+
+        <h2>
+          إحنا قريبين،<br />
+          حتى لو بعيد.
+        </h2>
+
+        <p class="info-description">
+          تواصل معانا بالطريقة اللي تناسبك. سواء مكالمة سريعة أو رسالة، هنكون
+          سعداء بخدمتك.
+        </p>
+
+        <div class="contact-methods">
+          <a href="#" class="contact-method">
+            <span class="method-icon">01</span>
+            <span class="method-content">
+              <small>اتصل بينا</small>
+              <strong dir="ltr">01000000000</strong>
+            </span>
+            <span class="method-arrow">↗</span>
+          </a>
+
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-method"
+          >
+            <span class="method-icon">02</span>
+            <span class="method-content">
+              <small>واتساب</small>
+              <strong dir="ltr">01200000000</strong>
+            </span>
+            <span class="method-arrow">↗</span>
+          </a>
+
+          <div class="contact-method">
+            <span class="method-icon">03</span>
+            <span class="method-content">
+              <small>مكاننا</small>
+              <strong>الفيوم، المسلة</strong>
+            </span>
+          </div>
+        </div>
+
+        <div class="working-hours">
+          <span class="status-dot"></span>
+          <div>
+            <small>مواعيد العمل</small>
+            <strong>يوميًا من 10 صباحًا حتى 12 مساءً</strong>
+          </div>
+        </div>
+
+        <div class="info-bottom">
+          بليلة على أصولها — من أول حبة قمح لحد آخر معلقة.
+        </div>
+      </aside>
+      <div class="contact-form-wrapper" data-aos="fade-right">
+        <div class="form-header">
+          <div>
+            <span class="section-label">رسالتك تهمنا</span>
+            <h2>قولنا في بالك إيه؟</h2>
+          </div>
+        </div>
+        <p class="form-description">املا البيانات دي وسيب الباقي علينا.</p>
+
+        <form class="contact-form">
+          <div class="input-row">
+            <div class="form-group">
+              <label for="name">اسمك</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="أحمد محمد"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">رقم الموبايل</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="01xxxxxxxxx"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">موضوع الرسالة</label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>اختار سبب التواصل</option>
+              <option value="استفسار عن المنيو">استفسار عن المنيو</option>
+              <option value="طلب أو حجز">طلب أو حجز</option>
+              <option value="حجز كمية كبيرة">حجز كمية كبيرة</option>
+              <option value="اقتراح أو شكوى">اقتراح أو شكوى</option>
+              <option value="أخرى">موضوع آخر</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">احكيلنا التفاصيل</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="اكتب رسالتك هنا بكل راحة..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            <span>إرسال الرسالة</span>
+            <span class="submit-arrow">←</span>
+          </button>
+
+          <p class="form-note">
+            كل رسالة بنستقبلها بتفرق معانا. شكرًا لثقتك في بليلة.
+          </p>
+        </form>
+      </div>
+    </section>
+    >
+    <footer class="foot">
+      <div class="container">
+        <div class="wrap">
+          <div class="foot-grid">
+            <div class="foot-brand">
+              <span class="brand-name">بليلة</span>
+              <p>
+                بليلة على أصولها. قمح كامل بينقع ١٢ ساعة ويتسلق على نار هادية،
+                وبنقدّمه سخن في علب مقفولة.
+              </p>
+            </div>
+            <div>
+              <h4>الصفحات</h4>
+              <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="menu.html">المنيو</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="login.html">الدخول</a></li>
+                <li><a href="signup.html">حساب جديد</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>المكان</h4>
+              <ul>
+                <li>العنوان · الفيوم، المسلة</li>
+                <li>مواعيد العمل · يوميًا من 10 صباحًا حتى 12 مساءً</li>
+                <li>الطلبات · متاحة يوميًا مع خدمة التوصيل</li>
+              </ul>
+            </div>
+            <div>
+              <h4>اطلب</h4>
+              <ul>
+                <li>رقم التواصل: 01000000000</li>
+                <li>واتساب: 01200000000</li>
+                <li>توصيل 15 ج · مجاني فوق 150 ج</li>
+                <li>كاش · فودافون كاش · انستاباي</li>
+              </ul>
+            </div>
+          </div>
+          <div class="foot-bot">
+            <span>بليلة على أصولها</span>
+            <span>الفيوم , المسلة</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 800,
+        easing: "ease-in-out",
+        once: true,
+        offset: 80,
+        disable: "mobile",
+      });
+    </script>
+    <script src="./script/script.js"></script>
+  </body>
+</html>

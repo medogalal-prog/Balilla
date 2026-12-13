@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>حساب جديد · حَبّة</title>
+    <meta
+      name="description"
+      content="اعمل حسابك في حَبّة في دقيقة: اسمك، رقم موبايلك، وإيميل، وبعد كده الطلب بيبقى أسرع."
+    />
+    <meta name="theme-color" content="#123A2B" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400..700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="stylesheet" href="./style/fis.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav class="container-nav">
+          <div class="title">
+            <h1>بليلة</h1>
+          </div>
+          <button
+            class="menu-toggle"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="nav-menu" id="nav-menu">
+            <ul>
+              <li><a href="./index.html">الرئيسية</a></li>
+              <li><a href="./about.html">من نحن</a></li>
+              <li><a href="./menu.html">المنيو</a></li>
+              <li><a href="./contact.html">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-actions">
+              <a href="./login.html" class="login">تسجيل دخول</a>
+              <a href="./fis.html" class="signup">حساب جديد</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="signup-section">
+      <div class="signup-container signup-layout">
+        <div class="signup-form-panel">
+          <p class="signup-eyebrow">حساب جديد</p>
+          <h1 class="signup-title">اعمل حسابك في دقيقة</h1>
+          <p class="signup-description">
+            اسمك، ورقم موبايلك، وإيميل. بعد كده الطلب بيبقى أسرع، والسلة بتفضل
+            زي ما سبتها.
+          </p>
+
+          <form class="signup-form">
+            <p class="signup-note signup-note-top">
+              ده نموذج تجريبي، جرّب بيانات وهمية زي
+              <span dir="ltr">01012345678</span> و
+              <span dir="ltr">name@example.com</span> وأي كلمة سر من ٨ حروف.
+            </p>
+
+            <div class="signup-field">
+              <label for="signupName">الاسم بالكامل</label>
+              <input
+                id="signupName"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="اسمك زي البطاقة"
+                required
+              />
+              <span class="signup-error">اكتب اسمك زي البطاقة.</span>
+            </div>
+
+            <div class="signup-fields-row">
+              <div class="signup-field">
+                <label for="signupPhone">رقم الموبايل</label>
+                <input
+                  id="signupPhone"
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="01xxxxxxxxx"
+                  pattern="01[0-9]{9}"
+                  required
+                />
+                <span class="signup-error">
+                  رقم الموبايل ١١ رقم، بيبدأ بـ 010 أو 011 أو 012 أو 015.
+                </span>
+              </div>
+
+              <div class="signup-field">
+                <label for="signupEmail">البريد الإلكتروني</label>
+                <input
+                  id="signupEmail"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="name@example.com"
+                  required
+                />
+                <span class="signup-error">
+                  اكتب إيميل صحيح زي name@example.com.
+                </span>
+              </div>
+            </div>
+
+            <div class="signup-field">
+              <label for="signupPass">كلمة السر</label>
+              <input
+                id="signupPass"
+                name="password"
+                type="password"
+                autocomplete="new-password"
+                placeholder="••••••••"
+                minlength="8"
+                required
+              />
+              <span class="signup-error">
+                كلمة السر لازم ٨ حروف على الأقل.
+              </span>
+            </div>
+
+            <div class="signup-field">
+              <label for="signupPass2">تأكيد كلمة السر</label>
+              <input
+                id="signupPass2"
+                name="password_confirm"
+                type="password"
+                autocomplete="new-password"
+                placeholder="اكتبها تاني"
+                minlength="8"
+                required
+              />
+              <span class="signup-error">
+                اكتب نفس كلمة السر، ٨ حروف على الأقل.
+              </span>
+            </div>
+
+            <label class="signup-checkbox">
+              <input type="checkbox" name="offers" value="1" />
+              اعطني عروض خاصة على الواتساب
+            </label>
+
+            <button
+              class="signup-submit"
+              type="button"
+              onclick="window.location.href = './index.html'"
+            >
+              اعمل الحساب
+            </button>
+          </form>
+
+          <p class="signup-alternative">
+            عندك حساب؟
+            <a class="signup-login-link" href="./login.html">ادخل من هنا</a>
+          </p>
+
+          <p class="signup-note">
+            مفيش بيانات بتتخزن على الموقع. الحسابات هتتفعّل مع التشغيل.
+          </p>
+        </div>
+
+        <aside class="signup-info-panel">
+          <div class="signup-brand">
+            <span class="signup-brand-name">حَبّة</span>
+            <span class="signup-brand-sub">HABBA — BALEELA</span>
+          </div>
+
+          <p class="signup-eyebrow signup-eyebrow-light">ليه حساب؟</p>
+          <h2>حساب واحد لكل طلباتك</h2>
+          <p>
+            التسجيل دقيقة واحدة: اسمك، رقمك، وإيميل. وبعد كده كل طلب بيبقى أسرع.
+          </p>
+
+          <ul class="signup-benefits">
+            <li>
+              <span class="signup-benefit-number">٠١</span>
+              <span>تسجيل سريع من غير أسئلة كتير.</span>
+            </li>
+            <li>
+              <span class="signup-benefit-number">٠٢</span>
+              <span>السلة بتفضل زي ما سبتها.</span>
+            </li>
+            <li>
+              <span class="signup-benefit-number">٠٣</span>
+              <span>تشوف طلبك فين قبل ما يوصل.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <div class="container">
+        <div class="wrap">
+          <div class="foot-grid">
+            <div class="foot-brand">
+              <span class="brand-name">بليلة</span>
+              <p>
+                بليلة على أصولها. قمح كامل بينقع ١٢ ساعة ويتسلق على نار هادية،
+                وبنقدّمه سخن في علب مقفولة.
+              </p>
+            </div>
+            <div>
+              <h4>الصفحات</h4>
+              <ul>
+                <li><a href="./index.html">الرئيسية</a></li>
+                <li><a href="./about.html">من نحن</a></li>
+                <li><a href="./menu.html">المنيو</a></li>
+                <li><a href="./contact.html">تواصل معنا</a></li>
+                <li><a href="./login.html">الدخول</a></li>
+                <li><a href="./fis.html">حساب جديد</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>المكان</h4>
+              <ul>
+                <li>العنوان · الفيوم، المسلة</li>
+                <li>مواعيد العمل · يوميًا من 10 صباحًا حتى 12 مساءً</li>
+                <li>الطلبات · متاحة يوميًا مع خدمة التوصيل</li>
+              </ul>
+            </div>
+            <div>
+              <h4>اطلب</h4>
+              <ul>
+                <li>رقم التواصل: 01000000000</li>
+                <li>واتساب: 01200000000</li>
+                <li>توصيل 15 ج · مجاني فوق 150 ج</li>
+                <li>كاش · فودافون كاش · انستاباي</li>
+              </ul>
+            </div>
+          </div>
+          <div class="foot-bot">
+            <span>بليلة على أصولها</span>
+            <span>الفيوم , المسلة</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

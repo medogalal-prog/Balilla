@@ -1,0 +1,145 @@
+.hero{
+    padding-block: 3em;
+}
+.content-about{
+    text-align: center;
+}
+.header-about{
+    font-size: 3.2em;
+    font-weight: 700;
+    color: #484141;
+    margin-bottom: .4em;
+}
+.desc-about{
+    font-size: 1em;
+    color: #5d5d5e;
+}
+
+.team-about{
+    background-color: #EAE4D5;
+    margin-top: 2em;
+    padding-block: 3em;
+}
+.title-team{
+    font-size:2.5em ;
+    font-weight: 800;
+}
+.cards-team {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin-inline: auto;
+  margin-block: 2em
+}
+
+.card {
+  background: #fffaf3;
+  border: 1px solid #eadbc9;
+  border-radius: 22px;
+  overflow: hidden;
+  text-align: center;
+  padding: 14px;
+  width: 280px;
+  flex: 1 1 250px;
+  max-width: 300px;
+  box-shadow: 0 6px 22px rgba(73, 42, 24, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 32px rgba(73, 42, 24, 0.14);
+}
+
+.card-image {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #eadbc9;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-image img {
+  transform: scale(1.06);
+}
+
+.card-content {
+  padding: 20px 10px 14px;
+}
+
+.card-content h3 {
+  color: #422719;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.card-content p {
+  color: #8b705d;
+  font-size: 15px;
+  margin: 0 0 16px;
+}
+
+.icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.icons a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #422719;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+.card-content a:hover {
+  background: #d99a43;
+  transform: translateY(-4px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cards-team {
+    gap: 18px;
+  }
+
+  .card {
+    flex: 1 1 220px;
+    max-width: 280px;
+  }
+
+  .card-image {
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cards-team {
+    gap: 16px;
+    padding-inline: 10px;
+  }
+
+  .card {
+    flex: 1 1 100%;
+    max-width: 320px;
+  }
+
+  .card-image {
+    height: 280px;
+  }
+}

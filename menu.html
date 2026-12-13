@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/menu.css" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <title>منيو - بليلة</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <nav class="container-nav">
+          <div class="title">
+            <h1>بليلة</h1>
+          </div>
+          <button
+            class="menu-toggle"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="nav-menu" id="nav-menu">
+            <ul>
+              <li><a href="/index.html">الرئيسية</a></li>
+              <li><a href="/about.html">من نحن</a></li>
+              <li><a href="/menu.html">المنيو</a></li>
+              <li><a href="/contact.html">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-actions">
+              <a href="/login.html" class="login">تسجيل دخول</a>
+              <a href="#" class="signup">حساب جديد</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <section class="menu" >
+      <div class="section-title" data-aos="zoom-in">
+        <h1>اكتشف المنيو</h1>
+        <p>اختار البليلة المفضلة عندك</p>
+      </div>
+      <div class="search" data-aos="zoom-in">
+        <input
+          type="text"
+          id="search-data"
+          dir="rtl"
+          placeholder="ابحث عن البليلة اللي بتحبها..."
+          onkeyup="searchinput(this.value)"
+        />
+      </div>
+      <div class="container-card" id="rowdata"></div>
+    </section>
+    <footer class="foot">
+      <div class="container">
+        <div class="wrap">
+          <div class="foot-grid">
+            <div class="foot-brand">
+              <span class="brand-name">بليلة</span>
+              <p>
+                بليلة على أصولها. قمح كامل بينقع ١٢ ساعة ويتسلق على نار هادية،
+                وبنقدّمه سخن في علب مقفولة.
+              </p>
+            </div>
+            <div>
+              <h4>الصفحات</h4>
+              <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="menu.html">المنيو</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="login.html">الدخول</a></li>
+                <li><a href="signup.html">حساب جديد</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>المكان</h4>
+              <ul>
+                <li>العنوان · الفيوم، المسلة</li>
+                <li>مواعيد العمل · يوميًا من 10 صباحًا حتى 12 مساءً</li>
+                <li>الطلبات · متاحة يوميًا مع خدمة التوصيل</li>
+              </ul>
+            </div>
+            <div>
+              <h4>اطلب</h4>
+              <ul>
+                <li>رقم التواصل: 01000000000</li>
+                <li>واتساب: 01200000000</li>
+                <li>توصيل 15 ج · مجاني فوق 150 ج</li>
+                <li>كاش · فودافون كاش · انستاباي</li>
+              </ul>
+            </div>
+          </div>
+          <div class="foot-bot">
+            <span>بليلة على أصولها</span>
+            <span>الفيوم , المسلة</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 800,
+        easing: "ease-in-out",
+        once: true,
+        offset: 80,
+        disable: "mobile",
+      });
+    </script>
+    <script src="script/index.js"></script>
+    <script src="./script/script.js"></script>
+  </body>
+</html>
